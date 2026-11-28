@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-28T21:45:19+07:00",
+  "exportedAt": "2026-11-28T22:50:10+07:00",
   "timezone": "Asia/Bangkok",
   "garmin": {
     "daily": [
@@ -3908,22 +3908,22 @@
       },
       {
         "date": "2026-11-28",
-        "kcal": 1952.0,
-        "steps": 3440,
+        "kcal": 2333.0,
+        "steps": 4468,
         "sleepHours": 5.0,
         "restingHR": 47.0,
         "weightKg": null,
-        "bodyBattery": 9.0,
+        "bodyBattery": 6.0,
         "sleepScore": 72,
         "sleepDeepMin": 47,
         "sleepLightMin": 171,
         "sleepRemMin": 81,
         "sleepAwakeMin": 9,
         "bodyBatteryHigh": 78.0,
-        "bodyBatteryLow": 9.0,
+        "bodyBatteryLow": 6.0,
         "bodyBatteryCharged": 68.0,
-        "bodyBatteryDrained": 72.0,
-        "stressAvg": 42.0,
+        "bodyBatteryDrained": 75.0,
+        "stressAvg": 43.0,
         "stressMax": 94.0,
         "hrv": {
           "lastNightAvg": 67.0,
@@ -3933,21 +3933,21 @@
         "vo2max": 51.9,
         "trainingStatus": "Recovery",
         "trainingLoad": {
-          "acute": 88.0,
+          "acute": 106.0,
           "chronic": 219.0,
           "acwr": 0.4,
           "acwrStatus": "LOW",
           "focus": {
-            "aerobicLow": 64.0,
+            "aerobicLow": 79.0,
             "aerobicHigh": 351.0,
             "anaerobic": 30.0,
             "feedback": "AEROBIC_LOW_SHORTAGE"
           }
         },
         "intensityMinutes": {
-          "moderate": 0,
-          "vigorous": 0,
-          "total": 0
+          "moderate": 49,
+          "vigorous": 2,
+          "total": 53
         },
         "floors": {
           "up": 1.0,
@@ -5321,6 +5321,124 @@
             "km": 0.0,
             "sec": 3615,
             "hr": 110.0
+          }
+        ]
+      },
+      {
+        "type": "strength_training",
+        "date": "2026-11-28",
+        "startTime": "2026-11-28 21:56:41",
+        "durationMin": 54.4,
+        "avgHR": 106.0,
+        "kcal": 342.0,
+        "name": "肌力訓練",
+        "id": 25226287162,
+        "sets": [
+          {
+            "name": "LEG_PRESS",
+            "cat": "SQUAT",
+            "kg": 61.0,
+            "reps": 20
+          },
+          {
+            "name": "LEG_PRESS",
+            "cat": "SQUAT",
+            "kg": 80.5,
+            "reps": 15
+          },
+          {
+            "name": "LEG_PRESS",
+            "cat": "SQUAT",
+            "kg": 111.0,
+            "reps": 12
+          },
+          {
+            "name": "LEG_PRESS",
+            "cat": "SQUAT",
+            "kg": 132.0,
+            "reps": 9
+          },
+          {
+            "name": "SEATED_CABLE_ROW",
+            "cat": "ROW",
+            "kg": 50.0,
+            "reps": 21
+          },
+          {
+            "name": "SEATED_CABLE_ROW",
+            "cat": "ROW",
+            "kg": 55.0,
+            "reps": 12
+          },
+          {
+            "name": "SEATED_CABLE_ROW",
+            "cat": "ROW",
+            "kg": 60.0,
+            "reps": 8
+          },
+          {
+            "name": "SEATED_CABLE_ROW",
+            "cat": "ROW",
+            "kg": 60.0,
+            "reps": 10
+          },
+          {
+            "name": "TRICEPS_PRESSDOWN",
+            "cat": "TRICEPS_EXTENSION",
+            "kg": 17.5,
+            "reps": 30
+          },
+          {
+            "name": "TRICEPS_PRESSDOWN",
+            "cat": "TRICEPS_EXTENSION",
+            "kg": 25.0,
+            "reps": 8
+          },
+          {
+            "name": "TRICEPS_PRESSDOWN",
+            "cat": "TRICEPS_EXTENSION",
+            "kg": 21.0,
+            "reps": 12
+          },
+          {
+            "name": "TRICEPS_PRESSDOWN",
+            "cat": "TRICEPS_EXTENSION",
+            "kg": 21.0,
+            "reps": 10
+          }
+        ],
+        "zones": [
+          {
+            "z": 1,
+            "min": 40.3,
+            "low": 95
+          },
+          {
+            "z": 2,
+            "min": 9.3,
+            "low": 114
+          },
+          {
+            "z": 3,
+            "min": 0.3,
+            "low": 133
+          },
+          {
+            "z": 4,
+            "min": 0.0,
+            "low": 152
+          },
+          {
+            "z": 5,
+            "min": 0.0,
+            "low": 171
+          }
+        ],
+        "laps": [
+          {
+            "km": 0.0,
+            "sec": 3261,
+            "hr": 106.0
           }
         ]
       }
