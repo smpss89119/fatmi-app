@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-29T19:46:16+07:00",
+  "exportedAt": "2026-11-29T20:54:04+07:00",
   "timezone": "Asia/Bangkok",
   "garmin": {
     "daily": [
@@ -4004,12 +4004,12 @@
       },
       {
         "date": "2026-11-29",
-        "kcal": 1988.0,
-        "steps": 7068,
+        "kcal": 2666.0,
+        "steps": 9310,
         "sleepHours": 7.3,
         "restingHR": 48.0,
         "weightKg": null,
-        "bodyBattery": 44.0,
+        "bodyBattery": 19.0,
         "sleepScore": 94,
         "sleepDeepMin": 50,
         "sleepLightMin": 269,
@@ -4018,35 +4018,35 @@
         "bodyBatteryHigh": 83.0,
         "bodyBatteryLow": 5.0,
         "bodyBatteryCharged": 78.0,
-        "bodyBatteryDrained": 39.0,
-        "stressAvg": 25.0,
-        "stressMax": 90.0,
+        "bodyBatteryDrained": 64.0,
+        "stressAvg": 31.0,
+        "stressMax": 93.0,
         "hrv": {
           "lastNightAvg": 62.0,
           "weeklyAvg": 63.0,
           "status": "BALANCED"
         },
-        "vo2max": 51.9,
-        "trainingStatus": "Recovery",
+        "vo2max": 51.0,
+        "trainingStatus": "Unproductive",
         "trainingLoad": {
-          "acute": 128.0,
+          "acute": 307.0,
           "chronic": 219.0,
-          "acwr": 0.5,
-          "acwrStatus": "LOW",
+          "acwr": 1.4,
+          "acwrStatus": "OPTIMAL",
           "focus": {
-            "aerobicLow": 120.0,
-            "aerobicHigh": 351.0,
+            "aerobicLow": 136.0,
+            "aerobicHigh": 462.0,
             "anaerobic": 30.0,
             "feedback": "AEROBIC_LOW_SHORTAGE"
           }
         },
         "intensityMinutes": {
-          "moderate": 54,
-          "vigorous": 21,
-          "total": 96
+          "moderate": 63,
+          "vigorous": 32,
+          "total": 127
         },
         "floors": {
-          "up": 3.0,
+          "up": 5.0,
           "down": 2.6
         },
         "sleep": {
@@ -5912,6 +5912,227 @@
             "km": 1.46,
             "sec": 1298,
             "hr": 132.0
+          }
+        ]
+      },
+      {
+        "type": "strength_training",
+        "date": "2026-11-29",
+        "startTime": "2026-11-29 20:41:55",
+        "durationMin": 20.0,
+        "avgHR": 117.0,
+        "kcal": 182.0,
+        "name": "肌力訓練",
+        "id": 25235495640,
+        "sets": [
+          {
+            "name": null,
+            "cat": "SQUAT",
+            "kg": 20.0,
+            "reps": 20
+          },
+          {
+            "name": null,
+            "cat": "SQUAT",
+            "kg": 20.0,
+            "reps": 20
+          },
+          {
+            "name": null,
+            "cat": "SQUAT",
+            "kg": 20.0,
+            "reps": 20
+          },
+          {
+            "name": null,
+            "cat": "SQUAT",
+            "kg": 20.0,
+            "reps": 20
+          },
+          {
+            "name": null,
+            "cat": "SQUAT",
+            "kg": 20.0,
+            "reps": 20
+          }
+        ],
+        "zones": [
+          {
+            "z": 1,
+            "min": 5.6,
+            "low": 95
+          },
+          {
+            "z": 2,
+            "min": 11.1,
+            "low": 114
+          },
+          {
+            "z": 3,
+            "min": 2.4,
+            "low": 133
+          },
+          {
+            "z": 4,
+            "min": 0.0,
+            "low": 152
+          },
+          {
+            "z": 5,
+            "min": 0.0,
+            "low": 171
+          }
+        ],
+        "laps": [
+          {
+            "km": 0.0,
+            "sec": 1202,
+            "hr": 117.0
+          }
+        ]
+      },
+      {
+        "type": "running",
+        "date": "2026-11-29",
+        "startTime": "2026-11-29 21:23:27",
+        "durationMin": 29.6,
+        "avgHR": 157.0,
+        "kcal": 421.0,
+        "name": "香山區 跑步",
+        "id": 25236040377,
+        "cardio": {
+          "type": "running",
+          "durationMin": 29.6,
+          "distanceKm": 5.22,
+          "paceSec": 337,
+          "speedKmh": 10.7,
+          "avgHR": 157.0,
+          "maxHR": 174.0,
+          "steps": 4782,
+          "cadence": 162.0,
+          "elevGain": 17.0,
+          "aerobicTE": 3.6,
+          "anaerobicTE": 0.2,
+          "teLabel": "LACTATE_THRESHOLD",
+          "load": 114.0,
+          "kcal": 421.0,
+          "zones": [
+            {
+              "z": 1,
+              "min": 0.3,
+              "low": 95
+            },
+            {
+              "z": 2,
+              "min": 0.3,
+              "low": 114
+            },
+            {
+              "z": 3,
+              "min": 3.2,
+              "low": 133
+            },
+            {
+              "z": 4,
+              "min": 25.6,
+              "low": 152
+            },
+            {
+              "z": 5,
+              "min": 0.2,
+              "low": 171
+            }
+          ],
+          "laps": [
+            {
+              "km": 1.0,
+              "sec": 352,
+              "hr": 150.0
+            },
+            {
+              "km": 1.0,
+              "sec": 334,
+              "hr": 160.0
+            },
+            {
+              "km": 1.0,
+              "sec": 343,
+              "hr": 157.0
+            },
+            {
+              "km": 1.0,
+              "sec": 334,
+              "hr": 160.0
+            },
+            {
+              "km": 1.0,
+              "sec": 344,
+              "hr": 158.0
+            },
+            {
+              "km": 0.22,
+              "sec": 67,
+              "hr": 169.0
+            }
+          ]
+        },
+        "zones": [
+          {
+            "z": 1,
+            "min": 0.3,
+            "low": 95
+          },
+          {
+            "z": 2,
+            "min": 0.3,
+            "low": 114
+          },
+          {
+            "z": 3,
+            "min": 3.2,
+            "low": 133
+          },
+          {
+            "z": 4,
+            "min": 25.6,
+            "low": 152
+          },
+          {
+            "z": 5,
+            "min": 0.2,
+            "low": 171
+          }
+        ],
+        "laps": [
+          {
+            "km": 1.0,
+            "sec": 352,
+            "hr": 150.0
+          },
+          {
+            "km": 1.0,
+            "sec": 334,
+            "hr": 160.0
+          },
+          {
+            "km": 1.0,
+            "sec": 343,
+            "hr": 157.0
+          },
+          {
+            "km": 1.0,
+            "sec": 334,
+            "hr": 160.0
+          },
+          {
+            "km": 1.0,
+            "sec": 344,
+            "hr": 158.0
+          },
+          {
+            "km": 0.22,
+            "sec": 67,
+            "hr": 169.0
           }
         ]
       }
