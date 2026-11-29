@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-29T11:45:49+07:00",
+  "exportedAt": "2026-11-29T12:54:16+07:00",
   "timezone": "Asia/Bangkok",
   "garmin": {
     "daily": [
@@ -4004,12 +4004,12 @@
       },
       {
         "date": "2026-11-29",
-        "kcal": 837.0,
-        "steps": 150,
+        "kcal": 1674.0,
+        "steps": 3617,
         "sleepHours": 7.3,
         "restingHR": 48.0,
         "weightKg": null,
-        "bodyBattery": 83.0,
+        "bodyBattery": 56.0,
         "sleepScore": 94,
         "sleepDeepMin": 50,
         "sleepLightMin": 269,
@@ -4018,9 +4018,9 @@
         "bodyBatteryHigh": 83.0,
         "bodyBatteryLow": 5.0,
         "bodyBatteryCharged": 78.0,
-        "bodyBatteryDrained": 0.0,
-        "stressAvg": 17.0,
-        "stressMax": 87.0,
+        "bodyBatteryDrained": 27.0,
+        "stressAvg": 21.0,
+        "stressMax": 88.0,
         "hrv": {
           "lastNightAvg": 62.0,
           "weeklyAvg": 63.0,
@@ -4029,21 +4029,21 @@
         "vo2max": 51.9,
         "trainingStatus": "Recovery",
         "trainingLoad": {
-          "acute": 77.0,
+          "acute": 128.0,
           "chronic": 219.0,
-          "acwr": 0.3,
+          "acwr": 0.5,
           "acwrStatus": "LOW",
           "focus": {
-            "aerobicLow": 79.0,
+            "aerobicLow": 120.0,
             "aerobicHigh": 351.0,
             "anaerobic": 30.0,
             "feedback": "AEROBIC_LOW_SHORTAGE"
           }
         },
         "intensityMinutes": {
-          "moderate": 0,
-          "vigorous": 0,
-          "total": 0
+          "moderate": 53,
+          "vigorous": 21,
+          "total": 95
         },
         "floors": {
           "up": 0.0,
@@ -5535,6 +5535,383 @@
             "km": 0.0,
             "sec": 3261,
             "hr": 106.0
+          }
+        ]
+      },
+      {
+        "type": "multi_sport",
+        "date": "2026-11-29",
+        "startTime": "2026-11-29 11:56:39",
+        "durationMin": 92.2,
+        "avgHR": null,
+        "kcal": 601.0,
+        "name": "複合式運動",
+        "id": 25231462247,
+        "children": [
+          {
+            "id": 25231462239,
+            "type": "strength_training",
+            "durationMin": 70.6,
+            "avgHR": 97.0,
+            "kcal": 359.0,
+            "sets": [
+              {
+                "name": null,
+                "cat": "BENCH_PRESS",
+                "kg": 29.0,
+                "reps": 17
+              },
+              {
+                "name": null,
+                "cat": "BENCH_PRESS",
+                "kg": 38.0,
+                "reps": 22
+              },
+              {
+                "name": null,
+                "cat": "BENCH_PRESS",
+                "kg": 43.0,
+                "reps": 11
+              },
+              {
+                "name": null,
+                "cat": "BENCH_PRESS",
+                "kg": 43.0,
+                "reps": 11
+              },
+              {
+                "name": null,
+                "cat": "BENCH_PRESS",
+                "kg": 47.0,
+                "reps": 7
+              },
+              {
+                "name": null,
+                "cat": "BENCH_PRESS",
+                "kg": 20.0,
+                "reps": 20
+              },
+              {
+                "name": "DUMBBELL_SHOULDER_PRESS",
+                "cat": "SHOULDER_PRESS",
+                "kg": 9.0,
+                "reps": 11
+              },
+              {
+                "name": "DUMBBELL_SHOULDER_PRESS",
+                "cat": "SHOULDER_PRESS",
+                "kg": 9.0,
+                "reps": 10
+              },
+              {
+                "name": "DUMBBELL_SHOULDER_PRESS",
+                "cat": "SHOULDER_PRESS",
+                "kg": 12.0,
+                "reps": 8
+              },
+              {
+                "name": "DUMBBELL_SHOULDER_PRESS",
+                "cat": "SHOULDER_PRESS",
+                "kg": 12.0,
+                "reps": 5
+              },
+              {
+                "name": "CABLE_BICEPS_CURL",
+                "cat": "CURL",
+                "kg": 25.0,
+                "reps": 16
+              },
+              {
+                "name": "CABLE_BICEPS_CURL",
+                "cat": "CURL",
+                "kg": 32.0,
+                "reps": 12
+              },
+              {
+                "name": "CABLE_BICEPS_CURL",
+                "cat": "CURL",
+                "kg": 37.0,
+                "reps": 8
+              },
+              {
+                "name": "CABLE_BICEPS_CURL",
+                "cat": "CURL",
+                "kg": 39.0,
+                "reps": 7
+              },
+              {
+                "name": "CABLE_BICEPS_CURL",
+                "cat": "CURL",
+                "kg": 39.0,
+                "reps": 6
+              }
+            ],
+            "zones": [
+              {
+                "z": 1,
+                "min": 41.2,
+                "low": 95
+              },
+              {
+                "z": 2,
+                "min": 3.1,
+                "low": 114
+              },
+              {
+                "z": 3,
+                "min": 0.0,
+                "low": 133
+              },
+              {
+                "z": 4,
+                "min": 0.0,
+                "low": 152
+              },
+              {
+                "z": 5,
+                "min": 0.0,
+                "low": 171
+              }
+            ],
+            "laps": [
+              {
+                "km": 0.0,
+                "sec": 4236,
+                "hr": 97.0
+              }
+            ]
+          },
+          {
+            "id": 25231462240,
+            "type": "walking",
+            "durationMin": 21.6,
+            "avgHR": 132.0,
+            "kcal": 242.0,
+            "cardio": {
+              "type": "walking",
+              "durationMin": 21.6,
+              "distanceKm": 1.46,
+              "paceSec": 827,
+              "speedKmh": 4.4,
+              "avgHR": 132.0,
+              "maxHR": 145.0,
+              "steps": 2062,
+              "cadence": 99.0,
+              "aerobicTE": 2.5,
+              "anaerobicTE": 0.0,
+              "teLabel": "AEROBIC_BASE",
+              "load": 40.0,
+              "kcal": 242.0,
+              "zones": [
+                {
+                  "z": 1,
+                  "min": 0.4,
+                  "low": 95
+                },
+                {
+                  "z": 2,
+                  "min": 5.1,
+                  "low": 114
+                },
+                {
+                  "z": 3,
+                  "min": 14.9,
+                  "low": 133
+                },
+                {
+                  "z": 4,
+                  "min": 0.0,
+                  "low": 152
+                },
+                {
+                  "z": 5,
+                  "min": 0.0,
+                  "low": 171
+                }
+              ],
+              "laps": [
+                {
+                  "km": 1.0,
+                  "sec": 940,
+                  "hr": 129.0
+                },
+                {
+                  "km": 0.46,
+                  "sec": 358,
+                  "hr": 140.0
+                }
+              ]
+            },
+            "zones": [
+              {
+                "z": 1,
+                "min": 0.4,
+                "low": 95
+              },
+              {
+                "z": 2,
+                "min": 5.1,
+                "low": 114
+              },
+              {
+                "z": 3,
+                "min": 14.9,
+                "low": 133
+              },
+              {
+                "z": 4,
+                "min": 0.0,
+                "low": 152
+              },
+              {
+                "z": 5,
+                "min": 0.0,
+                "low": 171
+              }
+            ],
+            "laps": [
+              {
+                "km": 1.0,
+                "sec": 940,
+                "hr": 129.0
+              },
+              {
+                "km": 0.46,
+                "sec": 358,
+                "hr": 140.0
+              }
+            ]
+          }
+        ],
+        "sets": [
+          {
+            "name": null,
+            "cat": "BENCH_PRESS",
+            "kg": 29.0,
+            "reps": 17
+          },
+          {
+            "name": null,
+            "cat": "BENCH_PRESS",
+            "kg": 38.0,
+            "reps": 22
+          },
+          {
+            "name": null,
+            "cat": "BENCH_PRESS",
+            "kg": 43.0,
+            "reps": 11
+          },
+          {
+            "name": null,
+            "cat": "BENCH_PRESS",
+            "kg": 43.0,
+            "reps": 11
+          },
+          {
+            "name": null,
+            "cat": "BENCH_PRESS",
+            "kg": 47.0,
+            "reps": 7
+          },
+          {
+            "name": null,
+            "cat": "BENCH_PRESS",
+            "kg": 20.0,
+            "reps": 20
+          },
+          {
+            "name": "DUMBBELL_SHOULDER_PRESS",
+            "cat": "SHOULDER_PRESS",
+            "kg": 9.0,
+            "reps": 11
+          },
+          {
+            "name": "DUMBBELL_SHOULDER_PRESS",
+            "cat": "SHOULDER_PRESS",
+            "kg": 9.0,
+            "reps": 10
+          },
+          {
+            "name": "DUMBBELL_SHOULDER_PRESS",
+            "cat": "SHOULDER_PRESS",
+            "kg": 12.0,
+            "reps": 8
+          },
+          {
+            "name": "DUMBBELL_SHOULDER_PRESS",
+            "cat": "SHOULDER_PRESS",
+            "kg": 12.0,
+            "reps": 5
+          },
+          {
+            "name": "CABLE_BICEPS_CURL",
+            "cat": "CURL",
+            "kg": 25.0,
+            "reps": 16
+          },
+          {
+            "name": "CABLE_BICEPS_CURL",
+            "cat": "CURL",
+            "kg": 32.0,
+            "reps": 12
+          },
+          {
+            "name": "CABLE_BICEPS_CURL",
+            "cat": "CURL",
+            "kg": 37.0,
+            "reps": 8
+          },
+          {
+            "name": "CABLE_BICEPS_CURL",
+            "cat": "CURL",
+            "kg": 39.0,
+            "reps": 7
+          },
+          {
+            "name": "CABLE_BICEPS_CURL",
+            "cat": "CURL",
+            "kg": 39.0,
+            "reps": 6
+          }
+        ],
+        "zones": [
+          {
+            "z": 1,
+            "min": 41.6,
+            "low": 95
+          },
+          {
+            "z": 2,
+            "min": 8.3,
+            "low": 114
+          },
+          {
+            "z": 3,
+            "min": 14.9,
+            "low": 133
+          },
+          {
+            "z": 4,
+            "min": 0.0,
+            "low": 152
+          },
+          {
+            "z": 5,
+            "min": 0.0,
+            "low": 171
+          }
+        ],
+        "laps": [
+          {
+            "km": 0.0,
+            "sec": 4236,
+            "hr": 97.0
+          },
+          {
+            "km": 1.46,
+            "sec": 1298,
+            "hr": 132.0
           }
         ]
       }
