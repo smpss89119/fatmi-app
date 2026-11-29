@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-29T07:46:25+07:00",
+  "exportedAt": "2026-11-29T08:54:16+07:00",
   "timezone": "Asia/Bangkok",
   "garmin": {
     "daily": [
@@ -4004,27 +4004,42 @@
       },
       {
         "date": "2026-11-29",
-        "kcal": 170.0,
-        "steps": 120,
-        "sleepHours": null,
-        "restingHR": 51.0,
+        "kcal": 837.0,
+        "steps": 150,
+        "sleepHours": 7.3,
+        "restingHR": 48.0,
         "weightKg": null,
-        "bodyBattery": 5.0,
-        "sleepScore": null,
-        "sleepDeepMin": null,
-        "sleepLightMin": null,
-        "sleepRemMin": null,
-        "sleepAwakeMin": null,
-        "bodyBatteryHigh": 5.0,
+        "bodyBattery": 83.0,
+        "sleepScore": 94,
+        "sleepDeepMin": 50,
+        "sleepLightMin": 269,
+        "sleepRemMin": 118,
+        "sleepAwakeMin": 1,
+        "bodyBatteryHigh": 83.0,
         "bodyBatteryLow": 5.0,
-        "bodyBatteryCharged": 0.0,
+        "bodyBatteryCharged": 78.0,
         "bodyBatteryDrained": 0.0,
-        "stressAvg": 47.0,
+        "stressAvg": 17.0,
         "stressMax": 87.0,
-        "hrv": null,
-        "vo2max": null,
-        "trainingStatus": null,
-        "trainingLoad": null,
+        "hrv": {
+          "lastNightAvg": 62.0,
+          "weeklyAvg": 63.0,
+          "status": "BALANCED"
+        },
+        "vo2max": 51.9,
+        "trainingStatus": "Recovery",
+        "trainingLoad": {
+          "acute": 77.0,
+          "chronic": 219.0,
+          "acwr": 0.3,
+          "acwrStatus": "LOW",
+          "focus": {
+            "aerobicLow": 79.0,
+            "aerobicHigh": 351.0,
+            "anaerobic": 30.0,
+            "feedback": "AEROBIC_LOW_SHORTAGE"
+          }
+        },
         "intensityMinutes": {
           "moderate": 0,
           "vigorous": 0,
@@ -4033,6 +4048,102 @@
         "floors": {
           "up": 0.0,
           "down": 0.0
+        },
+        "sleep": {
+          "start": "2026-11-29T02:08",
+          "end": "2026-11-29T09:26",
+          "deepMin": 50,
+          "coreMin": 269,
+          "remMin": 118,
+          "awakeMin": 1,
+          "segments": [
+            [
+              0,
+              17,
+              "core"
+            ],
+            [
+              17,
+              18,
+              "awake"
+            ],
+            [
+              18,
+              23,
+              "core"
+            ],
+            [
+              23,
+              51,
+              "deep"
+            ],
+            [
+              51,
+              56,
+              "core"
+            ],
+            [
+              56,
+              73,
+              "rem"
+            ],
+            [
+              73,
+              117,
+              "core"
+            ],
+            [
+              117,
+              134,
+              "deep"
+            ],
+            [
+              134,
+              145,
+              "core"
+            ],
+            [
+              145,
+              176,
+              "rem"
+            ],
+            [
+              176,
+              210,
+              "core"
+            ],
+            [
+              210,
+              215,
+              "deep"
+            ],
+            [
+              215,
+              244,
+              "core"
+            ],
+            [
+              244,
+              273,
+              "rem"
+            ],
+            [
+              273,
+              341,
+              "core"
+            ],
+            [
+              341,
+              382,
+              "rem"
+            ],
+            [
+              382,
+              438,
+              "core"
+            ]
+          ],
+          "lightMin": 269
         }
       }
     ],
