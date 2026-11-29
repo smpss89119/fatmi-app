@@ -1,56 +1,8 @@
 {
-  "exportedAt": "2026-11-29T22:51:04+07:00",
+  "exportedAt": "2026-11-30T06:51:09+07:00",
   "timezone": "Asia/Bangkok",
   "garmin": {
     "daily": [
-      {
-        "date": "2026-10-31",
-        "kcal": 2589.0,
-        "steps": 14413,
-        "sleepHours": 4.2,
-        "restingHR": 48.0,
-        "weightKg": null,
-        "bodyBattery": 5.0,
-        "sleepScore": 60,
-        "sleepDeepMin": 92,
-        "sleepLightMin": 133,
-        "sleepRemMin": 26,
-        "sleepAwakeMin": 6,
-        "bodyBatteryHigh": 75.0,
-        "bodyBatteryLow": 5.0,
-        "bodyBatteryCharged": 54.0,
-        "bodyBatteryDrained": 72.0,
-        "stressAvg": 47.0,
-        "stressMax": 99.0,
-        "hrv": {
-          "lastNightAvg": 60.0,
-          "weeklyAvg": 55.0,
-          "status": "BALANCED"
-        },
-        "vo2max": 53.9,
-        "trainingStatus": "Detraining",
-        "trainingLoad": {
-          "acute": 0.0,
-          "chronic": 219.0,
-          "acwr": 0.0,
-          "acwrStatus": "LOW",
-          "focus": {
-            "aerobicLow": 381.0,
-            "aerobicHigh": 58.0,
-            "anaerobic": 15.0,
-            "feedback": "AEROBIC_HIGH_SHORTAGE"
-          }
-        },
-        "intensityMinutes": {
-          "moderate": 0,
-          "vigorous": 2,
-          "total": 4
-        },
-        "floors": {
-          "up": 9.0,
-          "down": 12.8
-        }
-      },
       {
         "date": "2026-11-01",
         "kcal": 2721.0,
@@ -4004,12 +3956,12 @@
       },
       {
         "date": "2026-11-29",
-        "kcal": 3155.0,
-        "steps": 14486,
+        "kcal": 3359.0,
+        "steps": 15468,
         "sleepHours": 7.3,
         "restingHR": 48.0,
         "weightKg": null,
-        "bodyBattery": 16.0,
+        "bodyBattery": 9.0,
         "sleepScore": 94,
         "sleepDeepMin": 50,
         "sleepLightMin": 269,
@@ -4018,8 +3970,8 @@
         "bodyBatteryHigh": 83.0,
         "bodyBatteryLow": 5.0,
         "bodyBatteryCharged": 80.0,
-        "bodyBatteryDrained": 69.0,
-        "stressAvg": 31.0,
+        "bodyBatteryDrained": 76.0,
+        "stressAvg": 34.0,
         "stressMax": 93.0,
         "hrv": {
           "lastNightAvg": 62.0,
@@ -4144,6 +4096,39 @@
             ]
           ],
           "lightMin": 269
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "kcal": 176.0,
+        "steps": 476,
+        "sleepHours": null,
+        "restingHR": 51.0,
+        "weightKg": null,
+        "bodyBattery": 13.0,
+        "sleepScore": null,
+        "sleepDeepMin": null,
+        "sleepLightMin": null,
+        "sleepRemMin": null,
+        "sleepAwakeMin": null,
+        "bodyBatteryHigh": 13.0,
+        "bodyBatteryLow": 6.0,
+        "bodyBatteryCharged": 7.0,
+        "bodyBatteryDrained": 3.0,
+        "stressAvg": 35.0,
+        "stressMax": 90.0,
+        "hrv": null,
+        "vo2max": null,
+        "trainingStatus": null,
+        "trainingLoad": null,
+        "intensityMinutes": {
+          "moderate": 0,
+          "vigorous": 0,
+          "total": 0
+        },
+        "floors": {
+          "up": 0.0,
+          "down": 0.0
         }
       }
     ],
