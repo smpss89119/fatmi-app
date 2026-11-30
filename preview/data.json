@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T06:51:09+07:00",
+  "exportedAt": "2026-11-30T07:49:05+07:00",
   "timezone": "Asia/Bangkok",
   "garmin": {
     "daily": [
@@ -4100,24 +4100,28 @@
       },
       {
         "date": "2026-11-30",
-        "kcal": 176.0,
-        "steps": 476,
+        "kcal": 714.0,
+        "steps": 501,
         "sleepHours": null,
-        "restingHR": 51.0,
+        "restingHR": 49.0,
         "weightKg": null,
-        "bodyBattery": 13.0,
+        "bodyBattery": 79.0,
         "sleepScore": null,
         "sleepDeepMin": null,
         "sleepLightMin": null,
         "sleepRemMin": null,
         "sleepAwakeMin": null,
-        "bodyBatteryHigh": 13.0,
+        "bodyBatteryHigh": 79.0,
         "bodyBatteryLow": 6.0,
-        "bodyBatteryCharged": 7.0,
+        "bodyBatteryCharged": 73.0,
         "bodyBatteryDrained": 3.0,
-        "stressAvg": 35.0,
+        "stressAvg": 18.0,
         "stressMax": 90.0,
-        "hrv": null,
+        "hrv": {
+          "lastNightAvg": 56.0,
+          "weeklyAvg": 65.0,
+          "status": "BALANCED"
+        },
         "vo2max": null,
         "trainingStatus": null,
         "trainingLoad": null,
