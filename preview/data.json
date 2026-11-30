@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T07:49:05+07:00",
+  "exportedAt": "2026-11-30T08:54:13+07:00",
   "timezone": "Asia/Bangkok",
   "garmin": {
     "daily": [
@@ -4100,17 +4100,17 @@
       },
       {
         "date": "2026-11-30",
-        "kcal": 714.0,
-        "steps": 501,
-        "sleepHours": null,
+        "kcal": 722.0,
+        "steps": 583,
+        "sleepHours": 6.8,
         "restingHR": 49.0,
         "weightKg": null,
         "bodyBattery": 79.0,
-        "sleepScore": null,
-        "sleepDeepMin": null,
-        "sleepLightMin": null,
-        "sleepRemMin": null,
-        "sleepAwakeMin": null,
+        "sleepScore": 92,
+        "sleepDeepMin": 63,
+        "sleepLightMin": 245,
+        "sleepRemMin": 103,
+        "sleepAwakeMin": 1,
         "bodyBatteryHigh": 79.0,
         "bodyBatteryLow": 6.0,
         "bodyBatteryCharged": 73.0,
@@ -4122,9 +4122,20 @@
           "weeklyAvg": 65.0,
           "status": "BALANCED"
         },
-        "vo2max": null,
-        "trainingStatus": null,
-        "trainingLoad": null,
+        "vo2max": 51.0,
+        "trainingStatus": "Unproductive",
+        "trainingLoad": {
+          "acute": 254.0,
+          "chronic": 219.0,
+          "acwr": 1.1,
+          "acwrStatus": "OPTIMAL",
+          "focus": {
+            "aerobicLow": 136.0,
+            "aerobicHigh": 462.0,
+            "anaerobic": 30.0,
+            "feedback": "AEROBIC_LOW_SHORTAGE"
+          }
+        },
         "intensityMinutes": {
           "moderate": 0,
           "vigorous": 0,
@@ -4133,6 +4144,87 @@
         "floors": {
           "up": 0.0,
           "down": 0.0
+        },
+        "sleep": {
+          "start": "2026-11-30T01:15",
+          "end": "2026-11-30T08:07",
+          "deepMin": 63,
+          "coreMin": 245,
+          "remMin": 103,
+          "awakeMin": 1,
+          "segments": [
+            [
+              0,
+              1,
+              "core"
+            ],
+            [
+              1,
+              41,
+              "deep"
+            ],
+            [
+              41,
+              121,
+              "core"
+            ],
+            [
+              121,
+              142,
+              "rem"
+            ],
+            [
+              142,
+              159,
+              "core"
+            ],
+            [
+              159,
+              182,
+              "deep"
+            ],
+            [
+              182,
+              223,
+              "core"
+            ],
+            [
+              223,
+              251,
+              "rem"
+            ],
+            [
+              251,
+              332,
+              "core"
+            ],
+            [
+              332,
+              374,
+              "rem"
+            ],
+            [
+              374,
+              384,
+              "core"
+            ],
+            [
+              384,
+              385,
+              "awake"
+            ],
+            [
+              385,
+              400,
+              "core"
+            ],
+            [
+              400,
+              412,
+              "rem"
+            ]
+          ],
+          "lightMin": 245
         }
       }
     ],
